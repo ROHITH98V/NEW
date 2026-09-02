@@ -1,0 +1,1 @@
+ceo.jpg is the exact uploaded CEO image. The website frame preserves the full image without cropping or distortion.
